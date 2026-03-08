@@ -4,6 +4,7 @@ This is a collection of navigational tools and libraries.
 
 | Project          | Language   | Description              |
 |------------------|------------|--------------------------|
+| [ckmath][13]     | C          | C math library loosely patterned after `Numpy` 
 | [gciGps][1]      | C++/Python | Parsing NEMA messages
 | [gci_gps][12]    | C          | Parsing NEMA messages
 | [gciMock][6]     | C++        | Mock interfaces for testing
@@ -31,3 +32,4 @@ This is a collection of navigational tools and libraries.
 [10]: https://github.com/the-guild-of-calamitous-intent/gci_sensors
 [11]: https://github.com/the-guild-of-calamitous-intent/kmath
 [12]: https://github.com/the-guild-of-calamitous-intent/gci_gps
+[13]: https://github.com/the-guild-of-calamitous-intent/ckmath
