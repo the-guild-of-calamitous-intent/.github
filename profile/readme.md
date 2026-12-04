@@ -6,13 +6,11 @@ This is a collection of navigational tools and libraries.
 |------------------|------------|--------------------------|
 | [ckmath][13]     | C          | C math library loosely patterned after `Numpy` 
 | [gci_gps][12]    | C          | Parsing NEMA messages
-| [gciMock][6]     | C++        | Mock interfaces for testing
-|[gciNavigation][3]| C++/Python | more nav and filters?
 | [gci_pico][9]    | C          | Raspberry Pi Pico library
 | [gci_sensors][10]| C          | Interface with inertial sensors (`LIS3MDL`,`LSM6DSOX`,`BMP390`) via I2C (`libi2c`)
 | [ins_nav][5]     | C++/Python | Navigation filters and code
-| [kmath][11]      | C++        | yet another math library supporting matrix operations
-| [squaternion][4] | C/Python | simple quaternion math library and `ComplementaryFilter`
+| [kmath][11]      | C          | yet another math library supporting matrix operations
+| [squaternion][4] | C/Python   | simple quaternion math library and `ComplementaryFilter`
 
 
 
