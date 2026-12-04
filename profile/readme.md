@@ -10,10 +10,9 @@ This is a collection of navigational tools and libraries.
 |[gciNavigation][3]| C++/Python | more nav and filters?
 | [gci_pico][9]    | C          | Raspberry Pi Pico library
 | [gci_sensors][10]| C          | Interface with inertial sensors (`LIS3MDL`,`LSM6DSOX`,`BMP390`) via I2C (`libi2c`)
-| [gciWire][7]     | C++        | Linux clone of Arduino's `TwoWire`/`Wire` library for i2c
 | [ins_nav][5]     | C++/Python | Navigation filters and code
 | [kmath][11]      | C++        | yet another math library supporting matrix operations
-| [squaternion][4] | C++/Python | simple quaternion math library and `ComplementaryFilter`
+| [squaternion][4] | C/Python | simple quaternion math library and `ComplementaryFilter`
 
 
 
